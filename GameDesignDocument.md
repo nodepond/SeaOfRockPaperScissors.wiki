@@ -1,21 +1,21 @@
-#  Game Design Document
+# Game Design Concept
 
-## Game Design Concept
+## Introduction
 
-### Introduction
+## Background
 
-### Background
+## Description
 
-### Description
+## Key features
 
-### Key features
-
-### Genre
+## Genre
 Textadventure.
 
-### Platforms
+## Platforms
 This game should be playable on every single system, that has a console and the ability, to run [ruby](https://www.ruby-lang.org/). 
 
-### Concept art (optional)
+## Concept art (optional)
 
-## Sources: The anatomy of a game design document http://www.gamasutra.com/view/feature/3384/
+
+# Sources
+[The anatomy of a game design document: Gamasutra](http://www.gamasutra.com/view/feature/3384/)
