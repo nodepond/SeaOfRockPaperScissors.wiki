@@ -11,7 +11,7 @@ You play an aspiring pirate, stranded in the "Sea of Rock, Paper and Scossors". 
 
 ## Key features
  - A textadventure with pirates in it!
- - The best Rock, Paper, Scissots game-experience you can get in the console.
+ - The best Rock, Paper, Scissors game-experience you can get in the console.
  - The only Rock, Paper, Scissors Textadventure!
  - Available for free for every system with a console an Ruby.
  - It's open sourced under a remix-licence: Feel free to contribute or modify or branch!
