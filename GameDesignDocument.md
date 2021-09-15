@@ -7,7 +7,7 @@ Sea Of Rock, Paper and Scissors is the first Rock, Paper and Scissors-Textadvent
 This game is the result of the Global Game Jam 2014, made by Martin "Nodepond" Wisniowski at the Cologne Game Lab. I was spinning with three game-ideas at the initial pitch - in the end I merged two of the both ideas: a Rock, Paper, Scissors game and a text-adventure. Inspiration came from one of the stupidest end-boss fights in the history of computer-games: the Rock, Paper, Scissors matches in the game Alex Kidd (Sega Master System).
 
 ## Description
-You play an aspiring pirate, stranded in the "Sea of Rock, Paper and Scossors". You stand in front of a mighty pirate, that wants to battle you in a math of Rock, Paper, Scissors. Depending on who wins, speech of wisdom will be told (even by YOU!!). There are also some secret paths to win the game, but you will have to figure it out yourself (sometimes guess) in a textadventure style.
+You play an aspiring pirate, stranded in the "Sea of Rock, Paper and Scissors". You stand in front of a mighty pirate, that wants to battle you in a math of Rock, Paper, Scissors. Depending on who wins, speech of wisdom will be told (even by YOU!!). There are also some secret paths to win the game, but you will have to figure it out yourself (sometimes guess) in a textadventure style.
 
 ## Key features
  - A textadventure with pirates in it!
